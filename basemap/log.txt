@@ -1,14 +1,14 @@
-TS=2026-11-02T21:21:26Z
--rw-r--r-- 1 runner runner 290768655 Nov  3 01:24 kr.osm.pbf
--rw-r--r-- 1 runner runner 728552628 Nov  3 01:25 f.geojsonseq
--rw-r--r-- 1 runner runner 111088647 Nov  3 01:24 f.pbf
-features 1226786
-overview KB {'pr': 211, 'sc': 256, 'tr': 533, 'mw': 433, 'rv': 278, 'rw': 64, 'wt': 361, 'ur': 38, 'fo': 868, 'cn': 3}
-T1 tiles 349 KB {'te': 1804, 'teT': 0, 'pr': 629, 'mw': 396, 'rv': 624, 'sc': 1060, 'tr': 509, 'mwT': 1, 'wt': 570, 'trT': 1, 'scT': 0, 'rw': 110, 'prT': 1, 'cn': 1}
-T2 tiles 4448 KB {'mi': 5638, 'miT': 0, 'wt': 13}
-labels L1 22167 840 KB · L2 56478 2185 KB
-total KB 21132
+TS=2026-12-01T20:58:13Z
+-rw-r--r-- 1 runner runner 293269819 Dec  3 20:02 kr.osm.pbf
+-rw-r--r-- 1 runner runner 732592075 Dec  3 20:03 f.geojsonseq
+-rw-r--r-- 1 runner runner 111686381 Dec  3 20:02 f.pbf
+features 1234906
+overview KB {'pr': 210, 'sc': 256, 'tr': 543, 'mw': 436, 'rv': 278, 'rw': 64, 'wt': 362, 'ur': 38, 'fo': 868, 'cn': 3}
+T1 tiles 349 KB {'te': 1812, 'teT': 0, 'pr': 629, 'mw': 399, 'rv': 625, 'sc': 1061, 'tr': 517, 'mwT': 1, 'wt': 572, 'trT': 1, 'scT': 0, 'rw': 110, 'prT': 1, 'cn': 1}
+T2 tiles 4452 KB {'mi': 5668, 'miT': 0, 'wt': 13}
+labels L1 22248 843 KB · L2 56561 2188 KB
+total KB 21202
 DEM 재사용
--rw-r--r-- 1 runner runner 23538592 Nov  3 01:26 basemap2.json
--rw-r--r-- 1 runner runner 9987987 Nov  3 01:26 basemap2.json.gz
--rw-r--r-- 1 runner runner 1810372 Nov  3 01:26 hs.json.gz
+-rw-r--r-- 1 runner runner 23609117 Dec  3 20:04 basemap2.json
+-rw-r--r-- 1 runner runner 10018334 Dec  3 20:04 basemap2.json.gz
+-rw-r--r-- 1 runner runner  1810372 Dec  3 20:04 hs.json.gz
